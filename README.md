@@ -78,6 +78,3 @@ customer-churn-prediction/
 ## Tools Used
 
 Python (pandas, numpy, scikit-learn, matplotlib, seaborn)
-
-## No. of Weeks
-4 Weeks
